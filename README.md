@@ -1,60 +1,23 @@
 # ChromElevatorExtracter
-This is an project i have been recently working on. Its and program for the project chromelevator on **https://github.com/xaitax/Chrome-App-Bound-Encryption-Decryption**.
+This is an project i have been working on it's an simple project i created. It's like an extension for the project [**ChromElevator**](https://github.com/xaitax/Chrome-App-Bound-Encryption-Decryption) il explain it more in detail below.
 
-On the page you can read what it does. The only problem this program has is that the output folder which contains the passwords, tokens etc stay on the victim's computer. My program changes that it sends the information to an discord webhook what you set up. 
+## Paragraphs
 
-## Support
-I would appreciate it if you use this you can star this project it helps me!
 
-## Contents
-- [How does it work?](#how-does-it-work?)
-- [How to create an webhook?](#how-to-create-an-webhook)
-- [Folder config](#folder-configuration)
-- [Updates](#updates)
+## How to use it.
+First of all you need the ChromElevator exe which is already pre packed in the .zip here under releases the chromelevatorx64.exe is your file here. If you want to download it yourself then go ahead [**Here**](https://github.com/xaitax/Chrome-App-Bound-Encryption-Decryption). Then you will run the builder.exe to build your payload first of all i recommend running the option install requirements to make the program work. Then run it and follow the steps provided.
 
-## How does it work?
-
-To answer your question its actually simple.
-
-Run this command in powershell to start it.
-```
-python builder.py
-```
-or
-```
-Double click the exe if you installed the exe version.
-```
-Then you get asked the following.
+## Folder Structure
+Your folder structure in the end should look like this:
 
 ```
-Whats your webhook link?
-Here you just give your webhook  link.
-
-How is your .exe called?
-here you input what your .exe is called with extension of .exe behind the name for it to recognise the file
-
-Do you want self destruction this makes it so it deletes the chromelevator file? y/n
-Here if you do yes it deletes itself after running.
-```
-## How to create an webhook?
-
-If you dont know how to get your webhook link do the following:
-Go to your server > Server Settings > Integrations > Webhook
-If you dont have one then create one if you did copy the url and paste in the tool 
-
-## Folder configuration
-
-then you need to compile the payload.py that is created.
-
-then you need to put your compiled exe and the chromelevator in the same folder and then make the person run the compiled payload you made.
-
-```
-When run > launches chromelevator then it gets the .json files like passwords.json tokens.json etc.
-Then > it send the contents of that to your discord webhook
+|-Root
+|-- chromelevatorx64.exe (You can rename this and configure in the builder.)
+|-- The payload you created with the tool (NOT THE BUILDER ITSELF)
 ```
 
 ## Updates
+This is an old project i have been working on. I won't update this regularly if you have suggestions or bugs feel free to leave them in my [**Discord**](https://discord.gg/obfuscated).
 
-I started this project 3 days ago so you may experience some bugs or other things I'm working on some more features that i will release in the future. If you want to stay updated then join my [**discord**](https://discord.gg/pPQwpG7UBs) for updates giveaways and more!
-
-I am **not** responsible for any damages made. Use this program for **educational purposes only** or on machine's you have **explicit permission** to do this!
+## Disclaimer
+This tool is for educational purposes so use it on systems you own or have permission to. I am not responsible for any damages.
